@@ -49,7 +49,7 @@ export function ProductListing({
 				accessibilityLabel={`Add ${name} to Shipment`}
 			>
 				<IconSymbol
-					name="addfile"
+					name="file-add"
 					size={16}
 					color={
 						theme === "light" ? Colors.light.icon : Colors.dark.icon

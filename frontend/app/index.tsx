@@ -2,11 +2,11 @@ import { useCallback, useEffect, useState } from "react";
 import {
 	FlatList,
 	Linking,
-	SafeAreaView,
 	StyleSheet,
 	TouchableOpacity,
 	View,
 } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import { Colors } from "@/constants/Colors";
 import { IconSymbol, IconSymbolName } from "@/components/ui/IconSymbol";
 import { useColorScheme } from "@/hooks/useColorScheme";

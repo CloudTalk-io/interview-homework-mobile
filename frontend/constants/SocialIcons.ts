@@ -1,10 +1,10 @@
 export const SocialIcons = [
 	{
-		name: "facebook-square",
+		name: "facebook",
 		link: "https://facebook.com/CloudTalkCallCenter/",
 	},
 	{
-		name: "linkedin-square",
+		name: "linkedin",
 		link: "https://linkedin.com/company/cloudtalk.io/",
 	},
 	{
